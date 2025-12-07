@@ -12,4 +12,4 @@ https://www.microsoft.com/en-us/msrc/bounty
 https://bugbounty.meta.com/
 
 https://techidmanager.com/category/releases/azureadreleases/
-
+https://www.bugbountyhunt.com/programs
